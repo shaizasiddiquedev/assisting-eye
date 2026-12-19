@@ -6,14 +6,8 @@ import 'package:flutter/foundation.dart'
 
 /// Default [FirebaseOptions] for use with your Firebase apps.
 ///
-/// Example:
-/// ```dart
-/// import 'firebase_options.dart';
-/// // ...
-/// await Firebase.initializeApp(
-///   options: DefaultFirebaseOptions.currentPlatform,
-/// );
-/// ```
+/// Replace the placeholder values below with your own Firebase config
+/// (or run `flutterfire configure` locally).
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
@@ -50,20 +44,20 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBIoRJhU6A1rhPix8bGQzb_GFGaJ-D_LPc',
-    appId: '1:444160909716:web:3b2b66b1f6db26adaaef81',
-    messagingSenderId: '444160909716',
-    projectId: 'assisting-eye-prototype',
-    authDomain: 'assisting-eye-prototype.firebaseapp.com',
-    storageBucket: 'assisting-eye-prototype.firebasestorage.app',
-    measurementId: 'G-QSZMFS0D25',
+    apiKey: 'YOUR_WEB_API_KEY',
+    appId: 'YOUR_WEB_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
+    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
+    measurementId: 'YOUR_MEASUREMENT_ID',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB7I3dFOrMk3u3xsoxFJAXD8FHu6pyPI5E',
-    appId: '1:444160909716:android:063056712ed75d5faaef81',
-    messagingSenderId: '444160909716',
-    projectId: 'assisting-eye-prototype',
-    storageBucket: 'assisting-eye-prototype.firebasestorage.app',
+    apiKey: 'YOUR_ANDROID_API_KEY',
+    appId: 'YOUR_ANDROID_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
   );
 }
