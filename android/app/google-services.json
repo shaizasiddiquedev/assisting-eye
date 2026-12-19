@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444160909716",
+    "project_id": "assisting-eye-prototype",
+    "storage_bucket": "assisting-eye-prototype.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444160909716:android:063056712ed75d5faaef81",
+        "android_client_info": {
+          "package_name": "com.assistingeye.assisting_eye_prototype"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7I3dFOrMk3u3xsoxFJAXD8FHu6pyPI5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
